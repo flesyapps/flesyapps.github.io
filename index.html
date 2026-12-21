@@ -72,12 +72,19 @@ footer img{width:120px;height:auto}
 .top{padding:28px 32px}
 .hero{padding:24px 32px 56px}
 .hero img{width:220px}
-h1{font-size:44px;max-width:640px}
+h1{font-size:44px;max-width:760px}
 .lead{font-size:17px;max-width:560px}
 .card{margin:0 32px;padding:32px}
-.card[aria-labelledby=yawny]{display:grid;grid-template-columns:1fr 300px;column-gap:40px;row-gap:16px;align-content:start}
+.card[aria-labelledby=yawny]{display:grid;grid-template-columns:1fr 260px;grid-template-rows:1fr repeat(7,auto) 1fr;column-gap:48px;row-gap:16px}
 .card[aria-labelledby=yawny]>*{grid-column:1}
-.card[aria-labelledby=yawny]>.shot.tall{grid-column:2;grid-row:1/span 8;width:100%;align-self:center}
+.card[aria-labelledby=yawny]>.shot.tall{grid-column:2;grid-row:1/-1;width:100%;align-self:center}
+.card[aria-labelledby=yawny]>:nth-child(1){grid-row:2}
+.card[aria-labelledby=yawny]>:nth-child(2){grid-row:3}
+.card[aria-labelledby=yawny]>:nth-child(3){grid-row:4}
+.card[aria-labelledby=yawny]>:nth-child(5){grid-row:5}
+.card[aria-labelledby=yawny]>:nth-child(6){grid-row:6}
+.card[aria-labelledby=yawny]>:nth-child(7){grid-row:7}
+.card[aria-labelledby=yawny]>:nth-child(8){grid-row:8}
 .card[aria-labelledby=yawny] .btn{max-width:360px}
 .card[aria-labelledby=yawny] .note{text-align:left}
 .card.soon{display:grid;grid-template-columns:1.15fr 1fr;column-gap:36px;row-gap:12px}
